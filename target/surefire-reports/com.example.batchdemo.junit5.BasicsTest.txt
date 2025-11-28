@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.batchdemo.junit5.BasicsTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.example.batchdemo.junit5.BasicsTest
